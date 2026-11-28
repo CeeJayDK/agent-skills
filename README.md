@@ -5,6 +5,7 @@ Skills I have created for AI agents. They follow the open [Agent Skills](https:/
 | Skill | What it does |
 |---|---|
 | [ascii-art](skills/ascii-art/SKILL.md) | Draws ASCII art in my (CJ) soft, rounded style, tuned to the font it will be shown in, and checks its own drawings by rendering them. |
+| [reshadefx-optimization](skills/reshadefx-optimization/SKILL.md) | Writes, reviews and optimizes ReShade FX shaders (e.g. SweetFX), measuring every change with the [ReShade Testing Initiative](https://github.com/CeeJayDK/ReShade-Testing-Initiative) tools and AMD's Radeon GPU Analyzer. |
 
 ## Install
 
